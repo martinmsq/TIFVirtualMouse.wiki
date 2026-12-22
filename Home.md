@@ -5,5 +5,5 @@ El objetivo de esta documentación es servir como referencia para comprender có
 ## Empieza ahora
 
 > - [Lo básico](Lo-básico): Aprende lo básico de Visionic
-> - [Inicio rápido](): Instala el software de Visionic
-> - [Estructura del proyecto](): Conoce toda la estructura de inicio del proyecto
+> - [Inicio rápido](Inicio-rápido): Instala el software de Visionic
+> - [Estructura del proyecto](Estructura-del-proyecto): Conoce toda la estructura de inicio del proyecto
