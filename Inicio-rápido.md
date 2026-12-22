@@ -1,0 +1,1 @@
+Los siguientes pasos son para instalar Visionic en su ordenador.
