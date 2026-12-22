@@ -1,0 +1,1 @@
+assets/: Almacena todos los recursos visuales y de audio.
