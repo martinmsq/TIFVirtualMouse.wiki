@@ -1,7 +1,7 @@
 * [Bienvenido](Home)
 
 **EMPEZANDO**
-* [Lo básico](Lo-basico)
+* [Lo básico](Lo-básico)
 * [Inicio rápido](Inicio-rápido)
 
 **DETALLES**
