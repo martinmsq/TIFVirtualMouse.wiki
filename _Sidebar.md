@@ -2,7 +2,7 @@
 
 **EMPEZANDO**
 * [Lo básico](Lo-basico)
-* [Inicio rápido](Inicio-rapido)
+* [Inicio rápido](Inicio-rápido)
 
 **DETALLES**
 * [Estructura del proyecto](Estructura-del-proyecto)
