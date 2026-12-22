@@ -40,7 +40,7 @@ Hasta el momento Visionic soporta las siguientes configuraciones:
 
 Para el movimiento del cursor se hace uso de el dedo mayor de la mano izquierda, notara que una vez que la cámara web capture su mano, la punta de este dedo de la mano tiene un circulo relleno completo a diferencia del resto.
 
-<img width="300" height="250" alt="img-visionic-caption" src="https://github.com/user-attachments/assets/ff256c62-3072-4803-bc04-b05bf300a02a" />
+<img width="370" height="290" alt="img-visionic-caption" src="https://github.com/user-attachments/assets/ff256c62-3072-4803-bc04-b05bf300a02a" />
 
 La velocidad de reacción o sensibilidad y la amplitud de desplazamiento puede configurarse como vimos, mientras que la precisión se ajusta automáticamente dependiendo de la velocidad de desplazamiento de la mano.
 
