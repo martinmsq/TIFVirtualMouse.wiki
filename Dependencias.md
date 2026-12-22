@@ -1,0 +1,1 @@
+A continuación todas las dependencias utilizadas en el desarrollo de Visionic.
